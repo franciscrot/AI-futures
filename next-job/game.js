@@ -1,5 +1,5 @@
 (()=>{
-const offlineTemplate="\u003c!doctype html>\n\u003chtml lang=\"en\">\n\u003chead>\n\u003cmeta charset=\"utf-8\">\n\u003cmeta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover\">\n\u003cmeta name=\"theme-color\" content=\"#fcf4d8\">\n\u003cmeta name=\"description\" content=\"Next Job is a two-player card game about the future of work in Africa. Play six eras of tic-tac-toe and imagine new professions together.\">\n\u003ctitle>Next Job · The future of work in Africa\u003c/title>\n\u003cstyle id=\"gameSkin\">__TABLE_SKIN__\u003c/style>\n\u003cscript type=\"text/plain\" id=\"font-licenses\">Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded,\nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n\nCopyright 2019 IBM Corp. All rights reserved. IBMPlexSans-Italic[wdth,wght].ttf: Copyright 2019 IBM Corp. All rights reserved.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded,\nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n\u003c/script>\u003c/head>\n\u003cbody>\n\u003cdiv class=\"sky\" aria-hidden=\"true\">\u003c/div>\n\u003cmain id=\"game\">\n \u003cheader>\u003c/header>\n \u003csection class=\"table\">\n  \u003cdiv class=\"era\">\u003c/div>\n  \u003cdiv class=\"hand red\" id=\"red\">\u003c/div>\n  \u003cdiv class=\"mat\">\n   \u003cdiv class=\"trim\">\u003c/div>\n   \u003cdiv class=\"grid\">\u003c/div>\n  \u003c/div>\n  \u003cdiv class=\"hand black\" id=\"black\">\u003c/div>\n  \u003cdiv class=\"status\" aria-live=\"polite\">\u003c/div>\n \u003c/section>\n\u003c/main>\n\u003cdiv id=\"art\">\u003c/div>\n\u003cdialog aria-labelledby=\"title\">\u003cdiv class=\"sheet\">\u003c/div>\u003c/dialog>\n\u003cnoscript>Enable JavaScript to play Next Job.\u003c/noscript>\n\u003cscript>__GAME_CODE__\u003c/script>\n\u003c/body>\n\u003c/html>\n"
+const offlineTemplate="\u003c!doctype html>\n\u003chtml lang=\"en\">\n\u003chead>\n\u003cmeta charset=\"utf-8\">\n\u003cmeta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover\">\n\u003cmeta name=\"theme-color\" content=\"#fcf4d8\">\n\u003cmeta name=\"description\" content=\"Imagine six new jobs across six eras. Play Next Job with a friend or against the computer.\">\n\u003ctitle>Next Job\u003c/title>\n\u003cstyle id=\"gameSkin\">__TABLE_SKIN__\u003c/style>\n\u003cscript type=\"text/plain\" id=\"font-licenses\">Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded,\nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n\nCopyright 2019 IBM Corp. All rights reserved. IBMPlexSans-Italic[wdth,wght].ttf: Copyright 2019 IBM Corp. All rights reserved.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded,\nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n\u003c/script>\u003c/head>\n\u003cbody>\n\u003cdiv class=\"sky\" aria-hidden=\"true\">\u003c/div>\n\u003cmain id=\"game\">\n \u003cheader>\u003c/header>\n \u003csection class=\"table\">\n  \u003cdiv class=\"era\">\u003c/div>\n  \u003cdiv class=\"hand red\" id=\"red\">\u003c/div>\n  \u003cdiv class=\"mat\">\n   \u003cdiv class=\"trim\">\u003c/div>\n   \u003cdiv class=\"grid\">\u003c/div>\n  \u003c/div>\n  \u003cdiv class=\"hand black\" id=\"black\">\u003c/div>\n  \u003cdiv class=\"status\" aria-live=\"polite\">\u003c/div>\n \u003c/section>\n\u003c/main>\n\u003cdiv id=\"art\">\u003c/div>\n\u003cdialog aria-labelledby=\"title\">\u003cdiv class=\"sheet\">\u003c/div>\u003c/dialog>\n\u003cnoscript>Enable JavaScript to play Next Job.\u003c/noscript>\n\u003cscript>__GAME_CODE__\u003c/script>\n\u003c/body>\n\u003c/html>\n"
 // Next Job, AIMS Kigali. Look-up tables and glossary from
 // https://docs.google.com/document/d/166ew5b7Zt8MTHrUax50xsPh3vvPnzR1tJ4bXFCWgR-g
 // Suit order is hearts, diamonds, clubs, spades. Word order is en/sw/fr/lg.
@@ -1331,7 +1331,34 @@ const tables = [
 const langs=['English','Kiswahili','Français','Luganda']
 const codes=['en','sw','fr','lg']
 const words = {
- tagline:['The future of work in Africa','Mustakabali wa kazi barani Afrika','L’avenir du travail en Afrique','Ebiseera by’emirimu mu Afirika'],
+ joint:['Together','Pamoja','Ensemble','Awamu'],
+ questions:[
+  ['How will AI and other technologies change the work we do?',
+   'Will developing countries follow familiar paths, leapfrog ahead or step sideways into different technologies?',
+   'Which old tools and ways of working might make a comeback?',
+   'As the climate changes, what work will become essential? Who will do it?',
+   'What would a fair share of the work and its rewards look like?',
+   'Will former colonial powers pay reparations? Who will decide how to use them?'],
+  ['Akili bandia na teknolojia nyingine zitabadilishaje kazi tunazofanya?',
+   'Je, nchi zinazoendelea zitafuata njia tulizozizoea, zitaruka hatua fulani au zitachagua teknolojia tofauti kabisa?',
+   'Ni zana na mbinu gani za zamani za kufanya kazi huenda zikarudi?',
+   'Kadiri tabianchi inavyobadilika, ni kazi gani zitakuwa za lazima? Nani atazifanya?',
+   'Tunawezaje kugawana kazi na matunda yake kwa haki?',
+   'Je, nchi zilizotawala nyingine wakati wa ukoloni zitalipa fidia? Nani ataamua jinsi ya kuitumia?'],
+  ['Comment l’intelligence artificielle et les autres technologies transformeront-elles notre travail ?',
+   'Les pays en développement suivront-ils les chemins connus, sauteront-ils des étapes ou exploreront-ils d’autres voies technologiques ?',
+   'Quels outils et savoir-faire d’autrefois pourraient revenir en usage ?',
+   'Avec le changement climatique, quelles tâches deviendront indispensables ? Qui les accomplira ?',
+   'Comment partager équitablement le travail et ses fruits ?',
+   'Les anciennes puissances coloniales verseront-elles des réparations ? Qui décidera de leur utilisation ?'],
+  ['Amagezi ag’ekikugu (AI) ne tekinologiya omulala binaakyusa bitya emirimu gye tukola?',
+   'Amawanga agakyakula ganaagoberera amakubo ag’amanyiddwa, ganaabuuka emitendera egimu oba ganaalonda tekinologiya ow’enjawulo?',
+   'Bikozesebwa ki eby’edda n’enkola ki ez’emirimu ebiyinza okukomawo?',
+   'Ng’embeera y’obudde ekyukakyuka, mirimu ki egijja okwetaagisa ennyo? Ani anaagikola?',
+   'Tuyinza tutya okugabana emirimu n’ebibala byagyo mu bwenkanya?',
+   'Amawanga agaafuganga amalala ng’amatwale ganaasasula ensimbi ez’okuliyirira abo abaakosebwa? Ani anaasalawo engeri gye zinaakozesebwamu?']
+ ],
+ opening:['Before you play','Kabla ya kucheza','Avant de jouer','Nga tonnazannya'],
  solo:['1 player','Mchezaji 1','1 joueur','Omuzannyi 1'],
  two:['2 players','Wachezaji 2','2 joueurs','Abazannyi 2'],
  mode:['Game mode','Aina ya mchezo','Mode de jeu','Engeri y’omuzannyo'],
@@ -1340,25 +1367,25 @@ const words = {
  youTurn:['Your turn','Zamu yako','À vous de jouer','Zamu yo'],
  computerTurn:['Computer’s turn','Zamu ya kompyuta','Tour de l’ordinateur','Zamu ya kompyuta'],
  thinking:['Thinking…','Inafikiri…','Réflexion…','Erowooza…'],
- youWin:['You win!','Umeshinda!','Vous gagnez !','Owangudde!'],
- computerWin:['Computer wins!','Kompyuta imeshinda!','L’ordinateur gagne !','Kompyuta ewangudde!'],
- soloIntro:['In one-player mode, you play Red against the computer (Black). You invent the profession after each era. The computer sometimes makes mistakes.','Katika mchezo wa mchezaji mmoja, unacheza Nyekundu dhidi ya kompyuta (Nyeusi). Unabuni taaluma baada ya kila enzi. Kompyuta hukosea wakati mwingine.','En solo, vous jouez les rouges contre l’ordinateur (les noirs). Vous imaginez le métier après chaque ère. L’ordinateur se trompe parfois.','Mu muzannyo gw’omuzannyi omu, ozannya emmyufu ng’ovuganya ne kompyuta (enzirugavu). Oyiiyawo omulimu buli luvannyuma lw’ekiseera. Kompyuta oluusi ekola ensobi.'],
+ youWin:["You created a job!", "Umebuni kazi!", "Vous avez créé un métier !", "Oyiiyizza omulimu!"],
+ computerWin:["The computer created a job!", "Kompyuta imebuni kazi!", "L’ordinateur a créé un métier !", "Kompyuta eyiiyizza omulimu!"],
+ soloIntro:["Playing solo? You play red, the computer plays black, and you name each new job.", "Ukicheza peke yako, unatumia kadi nyekundu na kompyuta inatumia kadi nyeusi. Wewe ndiye unayetaja kila kazi mpya.", "En solo, vous jouez les rouges et l’ordinateur joue les noirs. À vous de nommer chaque nouveau métier.", "Bw’ozannya wekka, okozesa amakaadi amamyufu ne kompyuta ekozesa amaddugavu. Ggwe otuuma buli mulimu omuggya erinnya."],
  existingSkill:['Use existing skill','Tumia ujuzi uliopo','Utiliser une compétence existante','Kozesa obukugu obuliwo'],
  red:['Red','Nyekundu','Rouge','Emmyufu'],black:['Black','Nyeusi','Noir','Enzirugavu'],
  era:['Era','Enzi','Ère','Ekiseera'],of:['of','kati ya','sur','ku'],
  near:['Near Future','Wakati ujao wa karibu','Futur proche','Mu bbanga ettono'],
  far:['Far Future','Wakati ujao wa mbali','Futur lointain','Mu bbanga eddene'],
- redturn:['Red’s turn','Zamu ya Nyekundu','Au tour des rouges','Zannya emmyufu'],
- blackturn:['Black’s turn','Zamu ya Nyeusi','Au tour des noirs','Zannya enzirugavu'],
+ redturn:['Red’s turn','Zamu ya mwenye kadi nyekundu','Au tour des rouges','Zannya emmyufu'],
+ blackturn:['Black’s turn','Zamu ya mwenye kadi nyeusi','Au tour des noirs','Zannya enzirugavu'],
  pick:['Choose an empty space','Chagua nafasi tupu','Choisissez une case vide','Londa ekifo ekitaliimu kaadi'],
- guide:['Card guide','Mwongozo wa kadi','Guide des cartes','Amakaadi'],
- how:['How to play','Jinsi ya kucheza','Règles du jeu','Enzannya'],
+ guide:["Card guide", "Mwongozo wa kadi", "Guide des cartes", "Ennyinnyonnyola y’amakaadi"],
+ how:["How to play", "Jinsi ya kucheza", "Règles du jeu", "Engeri y’okuzannya"],
  lang:['Language','Lugha','Langue','Olulimi'],
  on:['Turn sound on','Washa sauti','Activer le son','Teekako eddoboozi'],
  off:['Mute sound','Zima sauti','Couper le son','Sirisa'],
  reset:['New game','Mchezo mpya','Nouvelle partie','Omuzannyo omuggya'],
  confirm:['Start a new game?','Kuanza mchezo mpya?','Nouvelle partie ?','Tutandike omuzannyo omuggya?'],
- lose:['The board, scores and notes for this game will be cleared.','Ubao, alama na maelezo ya mchezo huu yatafutwa.','Le plateau, les scores et les notes de cette partie seront effacés.','Amakaadi, obubonero n’ebiwandiiko by’omuzannyo guno bijja kuggibwawo.'],
+ lose:["This will clear the board, job counts and notes for this game.", "Ubao, idadi ya kazi na maelezo ya mchezo huu vitafutwa.", "Le plateau, le décompte des métiers et les notes de cette partie seront effacés.", "Amakaadi, omuwendo gw’emirimu n’ebiwandiiko by’omuzannyo guno bijja kuggibwawo."],
  cancel:['Cancel','Ghairi','Annuler','Sazaamu'],
  undo:['Undo move','Tengua hatua','Annuler le coup','Ddayo emabega'],
  close:['Close','Funga','Fermer','Ggalawo'],
@@ -1369,48 +1396,47 @@ const words = {
  play:['Place card','Weka kadi','Poser la carte','Teeka kaadi'],
  cell:['Space','Nafasi','Case','Ekifo'],
  board:['Game board','Ubao wa mchezo','Plateau de jeu','Ekisaawe ky’omuzannyo'],
- wins:['Wins','Ushindi','Victoires','Obuwanguzi'],
- redwin:['Red wins!','Nyekundu imeshinda!','Les rouges gagnent !','Emmyufu ewangudde!'],
- blackwin:['Black wins!','Nyeusi imeshinda!','Les noirs gagnent !','Enzirugavu ewangudde!'],
- winningLine:['Invent a job that brings together all three cards in the winning line.','Buni kazi inayounganisha kadi zote tatu za mstari ulioshinda.','Imaginez un métier qui combine les trois cartes de la ligne gagnante.','Muyiiye omulimu ogugatta ebiri ku makaadi asatu ag’omu lunyiriri oluwangudde.'],
- twoLines:['Two lines won at once. Choose one and invent a job using its three cards.','Mistari miwili imeshinda kwa wakati mmoja. Chagua mmoja na ubuni kazi kwa kutumia kadi zake tatu.','Deux lignes ont gagné à la fois. Choisissez-en une et inventez un métier avec ses trois cartes.','Ennyiriri bbiri ziwangudde omulundi gumu. Mulondeemu olumu muyiiye omulimu nga mukozesa amakaadi gaalwo asatu.'],
- draw:['It’s a draw','Sare','Match nul','Mulemaganye'],
- invent:['A new profession','Taaluma mpya','Un nouveau métier','Omulimu omuggya'],
+ wins:["Jobs created", "Kazi zilizobuniwa", "Métiers créés", "Emirimu egiyiiyiziddwa"],
+ redwin:["Red created a job!", "Mchezaji wa kadi nyekundu amebuni kazi!", "Les rouges ont créé un métier !", "Omuzannyi w’amakaadi amamyufu ayiiyizza omulimu!"],
+ blackwin:["Black created a job!", "Mchezaji wa kadi nyeusi amebuni kazi!", "Les noirs ont créé un métier !", "Omuzannyi w’amakaadi amaddugavu ayiiyizza omulimu!"],
+ winningLine:["What job would need all three skills in this line?", "Ni kazi gani ingehitaji ujuzi wote watatu katika mstari huu?", "Quel métier ferait appel aux trois compétences de cette ligne ?", "Mulimu ki ogwetaaga obukugu bwonna obusatu obuli mu lunyiriri luno?"],
+ twoLines:["Two lines at once! Choose one and combine its three cards into a job.", "Umekamilisha mistari miwili kwa wakati mmoja! Chagua mmoja na ubuni kazi kwa kutumia kadi zake tatu.", "Deux lignes d’un coup ! Choisissez-en une et imaginez un métier à partir de ses trois cartes.", "Ennyiriri bbiri zijjudde omulundi gumu! Londa olumu okozese amakaadi gaalwo asatu okuyiiya omulimu."],
+ draw:["A job created together", "Kazi iliyobuniwa pamoja", "Un métier créé ensemble", "Omulimu oguyiiyiziddwa awamu"],
+ invent:['A new profession','Kazi mpya','Un nouveau métier','Omulimu omuggya'],
  mix:['Choose a mixed line through the last card. Combine all three skills into one job.','Chagua mstari wenye rangi zote unaopitia kadi ya mwisho. Unganisha ujuzi wote watatu katika kazi moja.','Choisissez une ligne bicolore passant par la dernière carte. Combinez les trois compétences en un métier.','Londa olunyiriri olwa langi zombi oluyita ku kaadi esembayo. Gatta obukugu obusatu okufuna omulimu gumu.'],
- row:['Row','Mstari mlalo','Ligne','Olusimba olw’ebbali'],
- col:['Column','Safu wima','Colonne','Olusimba olusimbye'],
+ row:['Row','Mstari mlalo','Ligne','Olunyiriri olw’ebbali'],
+ col:['Column','Safu wima','Colonne','Olunyiriri olusimbye'],
  diag1:['Diagonal 1','Ulalo 1','Diagonale 1','Obukiika 1'],
  diag2:['Diagonal 2','Ulalo 2','Diagonale 2','Obukiika 2'],
- name:['What is this profession?','Hii ni taaluma gani?','Quel est ce métier ?','Guno mulimu ki?'],
- change:['How has the world changed to make this profession important?','Dunia imebadilikaje hata taaluma hii ikawa muhimu?','Comment le monde a-t-il changé pour rendre ce métier important ?','Ensi ekyuse etya ne kifuula omulimu guno omukulu?'],
+ name:["What would you call this job?", "Ungeipa kazi hii jina gani?", "Quel nom donneriez-vous à ce métier ?", "Omulimu guno wandiguwadde linnya ki?"],
+ change:["What changed in the world to make this job important?", "Ni nini kilichobadilika duniani hata kazi hii ikawa muhimu?", "Qu’est-ce qui a changé dans le monde pour que ce métier devienne important ?", "Kiki ekyakyuka mu nsi omulimu guno ne gufuuka omukulu?"],
  talk:['Discuss together or jot down your ideas.','Jadilini pamoja au andikeni mawazo yenu.','Discutez ensemble ou notez vos idées.','Mukubaganye ebirowoozo oba mubiwandiike.'],
  optional:['Optional','Si lazima','Facultatif','Si kya buwaze'],
  next:['Next era','Enzi inayofuata','Ère suivante','Ekiseera ekiddako'],
  see:['View result','Angalia matokeo','Voir le résultat','Laba ebivuddemu'],
  summary:['Game summary','Muhtasari','Bilan de la partie','Ebivuddemu'],
- tie:['The game is tied','Mchezo umeisha kwa sare','La partie est nulle','Omuzannyo guwedde maliri'],
- reflect:['Is this a positive vision for Africa’s future? If not, what might make the difference to create a positive future?','Je, haya ni maono mazuri ya mustakabali wa Afrika? Kama sivyo, nini kinaweza kubadilika ili kuleta mustakabali mzuri?','Est-ce une vision positive de l’avenir de l’Afrique ? Sinon, que pourrait-on changer pour créer un avenir positif ?','Kino kifaananyi kirungi eky’ebiseera bya Afirika eby’omu maaso? Bwe kiba si bwe kityo, kiki ekiyinza okukyuka ebiseera eby’omu maaso bibe birungi?'],
+ reflect:["Who benefits from the jobs you imagined? Whose needs are still unmet?", "Nani ananufaika na kazi mlizobuni? Mahitaji ya nani bado hayajatimizwa?", "À qui profitent les métiers que vous avez imaginés ? Quels besoins restent sans réponse ?", "Ani aganyulwa mu mirimu gye muyiiye? Byetaago by’ani ebitannakolebwako?"],
  again:['Play again','Cheza tena','Rejouer','Ddamu okuzannya'],
  save:['Download notes','Pakua maelezo','Télécharger les notes','Funa ebiwandiiko'],
  offline:['Save game for offline play','Pakua mchezo ucheze bila intaneti','Télécharger le jeu hors ligne','Funa omuzannyo ogutaliiko yintaneeti'],
- intro:['Two players share one screen. Red plays hearts and diamonds. Black plays clubs and spades.','Wachezaji wawili hutumia skrini moja. Nyekundu hucheza ♥ na ♦. Nyeusi hucheza ♣ na ♠.','Deux personnes partagent un écran. Les rouges jouent les cœurs et les carreaux. Les noirs jouent les trèfles et les piques.','Abazannyi babiri bakozesa olutimbe lumu. Emmyufu ezannya ♥ ne ♦. Enzirugavu ezannya ♣ ne ♠.'],
+ intro:["Two players share a screen. Red plays ♥ and ♦, Black plays ♣ and ♠.", "Wachezaji wawili hutumia skrini moja. Mmoja hutumia kadi nyekundu (♥ na ♦), mwingine kadi nyeusi (♣ na ♠).", "À deux, partagez un écran. Les rouges jouent les cœurs et les carreaux, les noirs les trèfles et les piques.", "Abazannyi babiri bakozesa olutimbe lumu. Omu akozesa amakaadi amamyufu (♥ ne ♦), omulala amaddugavu (♣ ne ♠)."],
  rules:[
-  ['Take turns placing the top card of your pile. Tap an empty space to play, or tap a card to read it in all four languages. With a joker, choose a suit and invent a word.',
-   'Make a line of three in your colour across, down or diagonally to win the era. Use the three winning cards to invent a new profession together.',
-   'If all nine spaces fill without a winner, pick a line through the last card. Together, imagine a profession that needs all three skills. What changed to make it important?',
-   'Play six eras, taking turns to start. After three eras, the cards change. Red now supplies domains and Black supplies actions. Whoever wins more eras wins the game.'],
-  ['Chezeni kwa zamu kwa kutumia kadi ya juu. Gusa nafasi tupu ili kucheza, au gusa kadi uisome kwa lugha zote nne. Ukipata Joker, chagua alama na ubuni neno.',
-   'Panga kadi tatu za rangi yako kwa mlalo, wima au ulalo ili kushinda enzi. Tumia kadi tatu zilizoshinda kubuni taaluma mpya pamoja.',
-   'Nafasi zote tisa zikijaa bila mshindi, chagueni mstari unaopitia kadi ya mwisho. Fikirieni pamoja taaluma inayohitaji ujuzi wote watatu. Ni nini kimebadilika?',
-   'Chezeni enzi sita mkipokezana kuanza. Baada ya enzi tatu, kadi hubadilika. Nyekundu hutoa nyanja na Nyeusi hutoa vitendo. Anayeshinda enzi nyingi zaidi ndiye mshindi.'],
-  ['À tour de rôle, jouez la première carte de votre pile. Touchez une case vide pour jouer ou une carte pour la lire dans les quatre langues. Avec un joker, choisissez un symbole et inventez un mot.',
-   'Alignez trois cartes de votre camp à l’horizontale, à la verticale ou en diagonale pour remporter l’ère. Inventez ensemble un nouveau métier avec ces trois cartes.',
-   'Si le plateau est plein sans gagnant, choisissez une ligne passant par la dernière carte. Imaginez ensemble un métier qui exige les trois compétences. Qu’est-ce qui a changé ?',
-   'Jouez six ères en alternant la personne qui commence. Après trois ères, les cartes changent. Les rouges proposent des domaines et les noirs des actions. Le camp qui remporte le plus d’ères gagne.'],
-  ['Mukyusaganye okugenda nga muteekawo kaadi eri kungulu. Koona ekifo ekitaliimu kintu oba koona kaadi ogisome mu nnimi ennya. Bw’ofuna Joker, londa akabonero oyiiyeyo ekigambo.',
-   'Teeka amakaadi asatu aga langi yo mu lunyiriri olw’ebbali, olusimbye oba olw’obukiika owangule. Mukozese amakaadi asatu agawangudde okuyiiya omulimu omuggya awamu.',
-   'Ebifo omwenda bwe bijjula nga tewali awangudde, mulonde olunyiriri oluyita ku kaadi esembayo. Muyiiye omulimu ogwetaaga obukugu bwonna obusatu. Kiki ekyakyuse?',
-   'Muzannye ebiseera mukaaga nga mukyusaganya atandika. Oluvannyuma lw’ebiseera bisatu amakaadi gakyuka. Emmyufu elaga ebitundu by’obukugu, enzirugavu eraga ebikolwa. Asinga okuwangula ebiseera y’awangula.']
+  ['Take turns placing your top card on an empty space. Tap a card to read it in four languages. With a joker, choose a suit and invent a word or use an existing skill.',
+   'Line up three cards of your colour across, down or diagonally to create a job. Imagine how it brings the three skills together.',
+   'If the board fills without a single-colour line, choose a line through the last card. This job belongs to both sides.',
+   'Take turns starting each of six eras. From the fourth era, red cards give you domains and black cards give you actions.'],
+  ['Kwa zamu, wekeni kadi ya juu ya fungu lenu kwenye nafasi tupu. Gusa kadi ili uisome kwa lugha nne. Ukipata Joker, chagua alama kisha ubuni neno au utumie ujuzi uliopo.',
+   'Panga kadi tatu za rangi yako kwa mlalo, wima au ulalo ili kubuni kazi. Fikiria jinsi kazi hiyo inavyounganisha ujuzi wote watatu.',
+   'Ubao ukijaa bila mstari wa rangi moja, chagueni mstari unaopitia kadi ya mwisho. Hii ni kazi ya pamoja.',
+   'Chezeni enzi sita mkipokezana kuanza. Kuanzia enzi ya nne, kadi nyekundu zinaonyesha nyanja na kadi nyeusi zinaonyesha vitendo.'],
+  ['À tour de rôle, posez la première carte de votre pile sur une case vide. Touchez une carte pour la lire en quatre langues. Avec un joker, choisissez un symbole, puis inventez un mot ou reprenez une compétence existante.',
+   'Alignez trois cartes de votre couleur à l’horizontale, à la verticale ou en diagonale pour créer un métier. Imaginez comment il réunit ces trois compétences.',
+   'Si le plateau est plein sans alignement de trois cartes de même couleur, choisissez une ligne passant par la dernière carte. Ce métier est commun aux deux camps.',
+   'Jouez six ères en commençant à tour de rôle. À partir de la quatrième, les cartes rouges indiquent des domaines et les noires des actions.'],
+  ['Muweeragane okuteeka kaadi eri kungulu ku ntuumu yo mu kifo ekitaliimu kaadi. Koona ku kaadi ogisome mu nnimi nnya. Bw’ofuna Joker, londa akabonero, oyiiyewo ekigambo oba okozese obukugu obuliwo.',
+   'Teeka amakaadi asatu aga langi yo mu lunyiriri olw’ebbali, olusimbye oba olw’obukiika okuyiiya omulimu. Lowooza ku ngeri omulimu ogwo gye gugatta obukugu obusatu.',
+   'Ebifo byonna bwe bijjula nga tewali lunyiriri lwa langi emu, londa olunyiriri oluyita ku kaadi esembayo. Omulimu guno gwa njuyi zombi.',
+   'Muzannye ebiseera mukaaga nga muweeragana okutandika. Okuva ku kiseera eky’okuna, amakaadi amamyufu galaga ensonga ez’enjawulo ate amaddugavu galaga ebikolwa.']
  ],
  saved:['Progress and notes are saved in this browser.','Maendeleo na maelezo huhifadhiwa kwenye kivinjari hiki.','La partie et les notes sont enregistrées dans ce navigateur.','Omuzannyo n’ebiwandiiko biterekebwa mu bulawuza eno.'],
  volatile:['Progress lasts until this page closes.','Mchezo utaendelea hadi ukurasa ufungwe.','Partie conservée jusqu’à la fermeture de la page.','Omuzannyo gukoma ng’oggalawo omuko guno.']
@@ -3255,14 +3281,14 @@ function landscape(){
 Object.assign(words,{
  community:['Player suggestion','Pendekezo la mchezaji','Idée de joueur','Ekirowoozo ky’omuzannyi'],
  generated:['Card combination','Mchanganyiko wa kadi','Combinaison de cartes','Amakaadi amagatte'],
- own:['Write your own title','Andika jina lako la kazi','Proposez un titre','Wandiika erinnya ly’omulimu gwo'],
+ own:['Write your own title','Andika jina la kazi unayobuni','Proposez un nom de métier','Wandiika erinnya ly’omulimu gwo'],
  suggest:['Suggest','Pendekeza','Suggérer','Wa ekirowoozo'],
  suggestAgain:['Suggest again','Pendekeza tena','Suggérer à nouveau','Wa ekirowoozo ekirala'],
- sharing:['The titles you add are shared with other players','Majina ya kazi unayoongeza yanashirikiwa na wachezaji wengine','Les titres que vous ajoutez sont partagés avec les autres joueurs','Amannya g’emirimu g’oyongera gagabirwa abazannyi abalala'],
+ sharing:['The titles you add are shared with other players','Wachezaji wengine wanaweza kuona majina ya kazi unayoongeza','Les titres que vous ajoutez sont partagés avec les autres joueurs','Abazannyi abalala balaba amannya g’emirimu g’ogattako'],
  privateLine:['This round stays on this device.','Raundi hii inabaki kwenye kifaa hiki.','Cette manche reste sur cet appareil.','Omulundi guno gusigala ku kyuma kino.'],
  sending:['Saving title…','Tunahifadhi jina…','Enregistrement du titre…','Erinnya literekebwa…'],
  localOnly:['Continue privately','Endelea kwa faragha','Continuer en privé','Weeyongere mu kyama'],
- full:['Nine player titles already exist. You can keep your title on this device.','Kuna majina tisa ya wachezaji tayari. Unaweza kuweka jina lako kwenye kifaa hiki.','Neuf titres de joueur existent déjà. Vous pouvez garder votre titre sur cet appareil.','Waliwo amannya mwenda ag’abazannyi. Osobola okuleka erinnya lyo ku kyuma kino.'],
+ full:['Nine player titles already exist. You can keep your title on this device.','Wachezaji tayari wamependekeza majina tisa ya kazi. Unaweza kuweka jina lako kwenye kifaa hiki.','Les joueurs ont déjà proposé neuf noms de métier. Vous pouvez garder votre titre sur cet appareil.','Abazannyi baawaayo dda amannya g’emirimu mwenda. Osobola okuleka erinnya lyo ku kyuma kino.'],
  invalid:['Use a job title without links or contact details.','Tumia jina la kazi bila viungo au mawasiliano.','Proposez un métier sans liens ni coordonnées.','Wandiika omulimu awatali ndagiriro oba nnamba ya ssimu.'],
  unavailable:['Couldn’t share your title. Try again or continue privately.','Jina halijashirikiwa. Jaribu tena au endelea kwa faragha.','Impossible de partager votre titre. Réessayez ou continuez en privé.','Erinnya terigabiddwa. Ddamu ogezeeko oba weeyongere mu kyama.'],
 })
@@ -3568,7 +3594,7 @@ function chime(type,side=0){
  }catch{}
 }
 function drawNav(){
- $('header').innerHTML=`<div class="brand">${logo()}<div><h1>Next Job</h1><p>${t('tagline')}</p></div></div>
+ $('header').innerHTML=`<div class="brand">${logo()}<div><h1>Next Job</h1></div></div>
  <nav>${btn('guide',t('guide'),'cards','nav label')}${btn('rules',t('how'),'help','nav label')}
  <span class="navsep"></span>
  <button class="nav lang" data-act="lang" title="${t('lang')}" aria-label="${t('lang')}, ${langs[language]}">${icon('globe')}<span>${codes[language].toUpperCase()}</span></button>
@@ -3584,7 +3610,7 @@ function hand(side){
  const corner=`<b class="corner">${c.joker?'':c.rank}${pip(s)}</b>`
  const size=c.words.reduce((n,w)=>n+w.length,0)+c.words[language].length
  wrap.classList.toggle('active',isActive)
- wrap.innerHTML=`<div class="nameplate"><span class="suits">${pips}</span><b>${player(side)}</b><span class="score" aria-label="${t('wins')} ${score(game,side)}">${icon('trophy')}${score(game,side)}</span></div>
+ wrap.innerHTML=`<div class="nameplate"><span class="suits">${pips}</span><b>${player(side)}</b><span class="score" aria-label="${t('wins')} ${score(game,side)}">${icon('cards')}${score(game,side)}</span></div>
  <div class="pack"><div class="under bottom"></div><div class="under middle"></div>
  <button class="face ${size>121?'long':size>75?'medium':''}" data-act="read" data-id="${id}" aria-label="${esc(full({id}))}">
  ${corner}<span class="facebody">${scene(s)}<span class="words">${all}</span></span>${corner}</button></div>`
@@ -3616,7 +3642,7 @@ function drawStatus(){
 function redraw(){
  document.documentElement.lang=codes[language]
  $('#game').classList.toggle('solo',isSolo(game))
- document.title='Next Job · '+t('tagline')
+ document.title='Next Job'
  drawNav()
  $('.era').innerHTML=`<div class="eyebrow"><span>${pageTitle(game.era)}</span><div class="track" aria-hidden="true">${Array.from({length:6},(_,i)=>'<i class="'+(i<game.era?'filled':'')+'"></i>').join('')}</div></div><h2>${eraTitle(game.era)}</h2>`
  hand(0);hand(1);drawGrid();drawStatus()
@@ -3685,12 +3711,18 @@ function dismiss(){
 function modalAction(action,label,alt=''){
  return `<button class="action ${alt}" data-act="${action}">${label}</button>`
 }
+function welcome(){
+ const languages=langs.map((name,i)=>`<option value="${i}" lang="${codes[i]}" ${i===language?'selected':''}>${name}</option>`).join('')
+ const questions=t('questions').map(q=>`<li>${q}</li>`).join('')
+ const modes=game.moves.length||game.past.length?modalAction('close',t('board')):['solo','two'].map(m=>`<button class="action" data-act="begin" data-n="${m}">${t(m)}</button>`).join('')
+ openSheet('welcome','Next Job',`<select id="welcomeLang" aria-label="${t('lang')}">${languages}</select><ul>${questions}</ul><div class="actions">${modes}</div>`,t('opening'))
+}
 function rules(){
- openSheet('rules',t('how'),`<p>${t('intro')}</p><p class="guideTip">${t('soloIntro')}</p><ol>${t('rules').map(rule=>'<li>'+rule+'</li>').join('')}</ol>
+ openSheet('rules',t('how'),`<button class="textAction" data-act="welcome">${t('opening')}</button><p>${t('intro')}</p><p class="guideTip">${t('soloIntro')}</p><ol>${t('rules').map(rule=>'<li>'+rule+'</li>').join('')}</ol>
  <p class="guideTip">${t('ideaRule')}</p>
  <p class="footnote">${t(available?'saved':'volatile')}</p>
  <div class="actions"><button class="action" data-act="offline">${icon('save')}${t('offline')}</button></div>
- <p class="credit"><a href="https://docs.google.com/document/d/166ew5b7Zt8MTHrUax50xsPh3vvPnzR1tJ4bXFCWgR-g/edit" target="_blank" rel="noopener">Next Job</a> · AIMS, Kigali · 2026</p>`,t('tagline'))
+ <p class="credit"><a href="https://docs.google.com/document/d/166ew5b7Zt8MTHrUax50xsPh3vvPnzR1tJ4bXFCWgR-g/edit" target="_blank" rel="noopener">Next Job</a> · AIMS, Kigali · 2026</p>`)
 }
 function languageMenu(){
  openSheet('languages',t('lang'),`<div class="langlist">${langs.map((l,i)=>`<button data-act="selectlang" data-n="${i}" lang="${codes[i]}" aria-pressed="${i===language}">${l}${i===language?icon('check'):''}</button>`).join('')}</div>`)
@@ -3763,16 +3795,16 @@ function showResult(){
  if(!outcome)return
  const isDraw=outcome.winner===null
  const multiple=outcome.options.length>1
- const win=isDraw?'':`<div class="win ${colour[outcome.winner]}">${icon('trophy')}${outcomeLabel(outcome)}</div>`
+ const win=isDraw?'':`<div class="win ${colour[outcome.winner]}">${icon('cards')}${outcomeLabel(outcome)}</div>`
  const controls=multiple?`<div class="linechoices">${outcome.options.map((line,i)=>`<button data-act="choose" data-n="${i}" aria-pressed="${i===game.choice}">${lineIcon(line)}${lineName(line)}</button>`).join('')}</div>`:''
  const instruction=t(isDraw?'mix':multiple?'twoLines':'winningLine')
  const body=`${win}<p>${instruction}</p>${controls}
    <div class="reveals">${lineCards()}</div>
    ${suggestionBox(startSuggestions())}
    <label class="question">${t('change')}<textarea id="story" rows="2" maxlength="3500" placeholder="${t('optional')}">${esc(game.story)}</textarea></label>
-   <div id="shareError" role="alert"></div>
+   <footer class="eraNav"><div id="shareError" role="alert"></div>
    <div class="actions">${modalAction('close',t('board'),'secondary')}${modalAction('advance',t(game.era===6?'summary':'next'))}</div>
-   <button class="textAction" data-act="privateNext" hidden>${t('localOnly')}</button>`
+   <button class="textAction" data-act="privateNext" hidden>${t('localOnly')}</button></footer>`
  openSheet('result',t('invent'),body,pageTitle(game.era)+' · '+(isDraw?t('draw'):eraTitle(game.era)))
 }
 function outcomeLabel(r){
@@ -3782,15 +3814,14 @@ function recordHeading(r){
  return [t('era')+' '+r.era,eraTitle(r.era),outcomeLabel(r)].join(' · ')
 }
 function scoreLine(){
- return player(0)+' '+score(game,0)+'   /   '+player(1)+' '+score(game,1)
+ return t('wins')+' · '+player(0)+' '+score(game,0)+'   /   '+player(1)+' '+score(game,1)+'   /   '+t('joint')+' '+game.past.filter(r=>r.winner===null).length
 }
 function summary(){
- const red=score(game,0),black=score(game,1)
- const label=red===black?t('tie'):winLabel(red>black?0:1)
+ const label=t('summary')
  openSheet('summary',label,`<div class="tally">${scoreLine()}</div>
  <p>${t('reflect')}</p><ol class="records">${game.past.map(r=>`<li><small>${recordHeading(r)}</small>
  <b>${esc(currentTitle(r)||t('invent'))}</b><span>${r.group.map(m=>esc(titleOf(m,r.era))).join(' · ')}</span>${r.story?'<p>'+esc(r.story)+'</p>':''}</li>`).join('')}</ol>
- <div class="actions">${modalAction('save',icon('save')+t('save'),'secondary')}${modalAction('again',t('again'))}</div>`,t('summary'))
+ <div class="actions">${modalAction('save',icon('save')+t('save'),'secondary')}${modalAction('again',t('again'))}</div>`)
 }
 // Only the fixed template, CSS and original script go into the offline edition.
 const gameScript=document.currentScript.textContent
@@ -3805,7 +3836,7 @@ function downloadBlob(contents,format,name){
  setTimeout(()=>URL.revokeObjectURL(a.href),15000)
 }
 function download(){
- const text=['Next Job',t('tagline'),scoreLine(),'']
+ const text=['Next Job',scoreLine(),'']
  for(const r of game.past){
    text.push(recordHeading(r))
    for(const m of r.group){
@@ -3855,6 +3886,8 @@ document.addEventListener('click',e=>{
   privateNext(){finishEra(true)},
   selectlang(){language=+n;dismiss();redraw()},
   sound(){sound=!sound;chime('card');drawNav();save()},
+  welcome,
+  begin(){if(game.moves.length||game.past.length)askReset(n);else newGame(n,true)},
   rules,reset(){askReset()},
   mode(){changeMode(n)},
   startMode(){newGame(n)},
@@ -3892,6 +3925,7 @@ dialog.addEventListener('input',e=>{
  if(id==='story'){game[id]=value;save()}
 })
 dialog.addEventListener('change',e=>{
+ if(e.target.id==='welcomeLang'){language=+e.target.value;redraw();welcome();$('#welcomeLang').focus({preventScroll:true});return}
  if(e.target.matches('[data-pick]')){
    mixIds[+e.target.dataset.pick]=+e.target.value
    drawMixer(+e.target.dataset.pick)
@@ -3918,5 +3952,6 @@ $('.sky').innerHTML=landscape()
 redraw()
 document.fonts.ready.then(fit)
 if(result(game))showResult()
+else if(!game.moves.length&&!game.past.length)welcome()
 
 })()
