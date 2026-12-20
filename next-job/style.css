@@ -430,3 +430,14 @@ dialog{border:2px solid var(--ink);box-shadow:0 6px var(--ink),0 17px 45px #031e
 .reveal .scene{max-width:56px}
 .switch button,.action,.langlist button,.job,.search input{border-color:var(--ink)}
 .action:not(.secondary){box-shadow:0 2px #072e29}
+
+/* Game mode is visible but never competes with the board controls. */
+.modeSwitch{display:inline-flex;align-items:center;gap:0;margin-top:9px;border:1px solid #82988b;border-radius:6px;background:var(--paper);overflow:hidden}
+.modeSwitch button{padding:6px 14px;font-weight:700;font-size:.9rem;min-height:34px}
+.modeSwitch button+button{border-left:1px solid #82988b}
+.modeSwitch button[aria-pressed=true]{background:var(--teal);color:var(--paper)}
+.modeSwitch button[aria-pressed=false]:hover{background:#eee5ce}
+.empty:disabled{cursor:default;transform:none;opacity:.72}
+.solo .nameplate b{min-width:0;overflow-wrap:normal;letter-spacing:0}
+.solo .hand.black .nameplate b{font-size:clamp(.85rem,8.5cqw,1.85rem)}
+.joker .existingSkill{margin-top:9px}

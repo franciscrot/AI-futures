@@ -438,6 +438,17 @@ dialog{border:2px solid var(--ink);box-shadow:0 6px var(--ink),0 17px 45px #031e
 .reveal .scene{max-width:56px}
 .switch button,.action,.langlist button,.job,.search input{border-color:var(--ink)}
 .action:not(.secondary){box-shadow:0 2px #072e29}
+
+/* Game mode is visible but never competes with the board controls. */
+.modeSwitch{display:inline-flex;align-items:center;gap:0;margin-top:9px;border:1px solid #82988b;border-radius:6px;background:var(--paper);overflow:hidden}
+.modeSwitch button{padding:6px 14px;font-weight:700;font-size:.9rem;min-height:34px}
+.modeSwitch button+button{border-left:1px solid #82988b}
+.modeSwitch button[aria-pressed=true]{background:var(--teal);color:var(--paper)}
+.modeSwitch button[aria-pressed=false]:hover{background:#eee5ce}
+.empty:disabled{cursor:default;transform:none;opacity:.72}
+.solo .nameplate b{min-width:0;overflow-wrap:normal;letter-spacing:0}
+.solo .hand.black .nameplate b{font-size:clamp(.85rem,8.5cqw,1.85rem)}
+.joker .existingSkill{margin-top:9px}
 </style>
 <script type="text/plain" id="font-licenses">Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)
 
@@ -1981,6 +1992,18 @@ const langs=['English','Kiswahili','Français','Luganda']
 const codes=['en','sw','fr','lg']
 const words = {
  tagline:['The future of work in Africa','Mustakabali wa kazi barani Afrika','L’avenir du travail en Afrique','Ebiseera by’emirimu mu Afirika'],
+ solo:['1 player','Mchezaji 1','1 joueur','Omuzannyi 1'],
+ two:['2 players','Wachezaji 2','2 joueurs','Abazannyi 2'],
+ mode:['Game mode','Aina ya mchezo','Mode de jeu','Engeri y’omuzannyo'],
+ you:['You','Wewe','Vous','Ggwe'],
+ computer:['Computer','Kompyuta','Ordinateur','Kompyuta'],
+ youTurn:['Your turn','Zamu yako','À vous de jouer','Zamu yo'],
+ computerTurn:['Computer’s turn','Zamu ya kompyuta','Tour de l’ordinateur','Zamu ya kompyuta'],
+ thinking:['Thinking…','Inafikiri…','Réflexion…','Erowooza…'],
+ youWin:['You win!','Umeshinda!','Vous gagnez !','Owangudde!'],
+ computerWin:['Computer wins!','Kompyuta imeshinda!','L’ordinateur gagne !','Kompyuta ewangudde!'],
+ soloIntro:['In one-player mode, you play Red against the computer (Black). You invent the profession after each era. The computer sometimes makes mistakes.','Katika mchezo wa mchezaji mmoja, unacheza Nyekundu dhidi ya kompyuta (Nyeusi). Unabuni taaluma baada ya kila enzi. Kompyuta hukosea wakati mwingine.','En solo, vous jouez les rouges contre l’ordinateur (les noirs). Vous imaginez le métier après chaque ère. L’ordinateur se trompe parfois.','Mu muzannyo gw’omuzannyi omu, ozannya emmyufu ng’ovuganya ne kompyuta (enzirugavu). Oyiiyawo omulimu buli luvannyuma lw’ekiseera. Kompyuta oluusi ekola ensobi.'],
+ existingSkill:['Use existing skill','Tumia ujuzi uliopo','Utiliser une compétence existante','Kozesa obukugu obuliwo'],
  red:['Red','Nyekundu','Rouge','Emmyufu'],black:['Black','Nyeusi','Noir','Enzirugavu'],
  era:['Era','Enzi','Ère','Ekiseera'],of:['of','kati ya','sur','ku'],
  near:['Near Future','Wakati ujao wa karibu','Futur proche','Mu bbanga ettono'],
@@ -2075,8 +2098,8 @@ function deal(era,opening=false) {
  })
  return hands
 }
-function create(opening=false) {
- return {era:1,piles:deal(1,opening),moves:[],past:[],choice:0,profession:'',story:'',finished:false}
+function create(opening=false,mode='two') {
+ return {mode,era:1,piles:deal(1,opening),moves:[],past:[],choice:0,profession:'',story:'',finished:false}
 }
 function result(game){
  const last=game.moves.at(-1)
@@ -2137,6 +2160,66 @@ function chooseLine(game,index){
  game.previousTitle=draft?.previousTitle
  game.ballot=draft?.ballot
  game.suggestions=draft?.suggestions
+}
+
+// Solo keeps all of the normal rules, including alternating the starting side.
+const isSolo=game=>game.mode==='solo'
+const computerTurn=game=>isSolo(game)&&!game.finished&&!result(game)&&who(game)===1
+const canUndo=game=>!game.finished&&game.moves.some(m=>!isSolo(game)||m.owner===0)
+function undoTurn(game){
+ if(!canUndo(game))return false
+ if(isSolo(game))while(game.moves.at(-1)?.owner===1)undo(game)
+ undo(game)
+ return true
+}
+const chooseRandom=(items,random)=>items[Math.min(items.length-1,Math.floor(random()*items.length))]
+const computerMistakeRate=.18
+function computerMove(game,random=Math.random,mistakeRate=computerMistakeRate){
+ if(!computerTurn(game))return null
+ const board=Array(9).fill(-1)
+ for(const m of game.moves)board[m.pos]=m.owner
+ const memo=new Map()
+ const winner=()=>lines.find(l=>board[l[0]]!==-1&&l.every(p=>board[p]===board[l[0]]))
+ function evaluate(side,depth){
+   const key=board.join(',')
+   if(memo.has(key))return memo.get(key)
+   const win=winner()
+   if(win)return board[win[0]]===1?10-depth:depth-10
+   if(!board.includes(-1))return 0
+   let best=side===1?-Infinity:Infinity
+   for(let p=0;p<9;p++)if(board[p]===-1){
+     board[p]=side
+     const value=evaluate(1-side,depth+1)
+     board[p]=-1
+     best=side===1?Math.max(best,value):Math.min(best,value)
+   }
+   memo.set(key,best)
+   return best
+ }
+ const rated=[]
+ for(let p=0;p<9;p++)if(board[p]===-1){
+   board[p]=1
+   rated.push({pos:p,value:evaluate(0,1)})
+   board[p]=-1
+ }
+ const best=Math.max(...rated.map(m=>m.value))
+ const good=rated.filter(m=>m.value===best)
+ const weak=rated.filter(m=>m.value<best)
+ // Mistakes are genuinely inferior legal moves, not a change to the cards.
+ const choices=weak.length&&random()<mistakeRate?weak:good
+ return chooseRandom(choices,random).pos
+}
+function existingSkill(game,suit,language=0,random=Math.random,exclude=''){
+ const ordinary=tables[future(game.era)].filter(c=>!c.joker&&c.suit===suit)
+ const used=new Set(game.moves.map(m=>m.word||card(game.era,m.id).words[language]))
+ const unused=ordinary.filter(c=>!used.has(c.words[language])&&c.words[language]!==exclude)
+ const chosen=chooseRandom(unused.length?unused:ordinary,random)
+ return chosen?.words[language]??''
+}
+function computerJoker(game,language=0,random=Math.random){
+ if(!computerTurn(game)||!card(game.era,game.piles[1][0]).joker)return null
+ const suit=2+Math.min(1,Math.floor(random()*2))
+ return {suit,word:existingSkill(game,suit,language,random)}
 }
 
 ;
@@ -4115,7 +4198,8 @@ let sound=stored?.sound??true
 let view=null, guideEra=game.era, pending, lastFocus=null
 const t=id=>words[id][language]
 const eraTitle=era=>t(future(era)?'far':'near')
-const player=c=>t(colour[c])
+const player=c=>t(isSolo(game)?c===0?'you':'computer':colour[c])
+const winLabel=c=>t(isSolo(game)?c===0?'youWin':'computerWin':colour[c]+'win')
 const suiting=m=>m.suit??card(m.era||game.era,m.id).suit
 const titleOf=(m,era=game.era)=>m.word||card(era,m.id).words[language]
 const ident=(m,era=game.era)=>{const c=card(era,m.id);return (c.joker?t('joker'):c.rank)+((c.joker&&!m.word)?'':symbols[m.suit??c.suit])}
@@ -4178,24 +4262,25 @@ function drawGrid(){
  grid.innerHTML=Array.from({length:9},(_,pos)=>{
    const m=game.moves.find(m=>m.pos===pos)
    const cell=t('cell')+' '+(pos+1)
-   if(!m)return `<button class="slot empty ${colour[who(game)]}" data-act="play" data-pos="${pos}" ${outcome?'disabled':''} aria-label="${cell}">${icon('plus')}</button>`
+   if(!m)return `<button class="slot empty ${colour[who(game)]}" data-act="play" data-pos="${pos}" ${outcome||computerTurn(game)?'disabled':''} aria-label="${cell}">${icon('plus')}</button>`
    return `<button class="slot placed ${colour[m.owner]} ${selected.includes(pos)?'chosen':''} ${outcome&&!selected.includes(pos)?'dim':''}" data-act="read" data-pos="${pos}" aria-label="${esc(cell+', '+player(m.owner)+', '+full(m))}">${little(m)}</button>`
  }).join('')
 }
 function drawStatus(){
  const outcome=result(game), side=who(game)
- const undo=game.moves.length&&!game.finished?btn('undo',t('undo'),'undo','undo'):''
+ const undo=canUndo(game)?btn('undo',t('undo'),'undo','undo'):''
  const label=outcome?`<button class="resultBtn" data-act="result">${icon('cards')}${t(game.finished?'summary':'see')}</button>`:
- `<div class="turn ${colour[side]}">${pip(card(game.era,game.piles[side][0]).joker?4:card(game.era,game.piles[side][0]).suit)}${t(colour[side]+'turn')}</div><span class="instruction">${t('pick')}</span>`
- $('.status').innerHTML=`<div class="statusbar ${outcome?'done':''}">${label}${undo}</div>`
+ `<div class="turn ${colour[side]}">${pip(card(game.era,game.piles[side][0]).joker?4:card(game.era,game.piles[side][0]).suit)}${t(isSolo(game)?side===0?'youTurn':'computerTurn':colour[side]+'turn')}</div><span class="instruction">${t(computerTurn(game)?'thinking':'pick')}</span>`
+ $('.status').innerHTML=`<div class="statusbar ${outcome?'done':''}">${label}${undo}</div><div class="modeSwitch" role="group" aria-label="${t('mode')}">${['solo','two'].map(mode=>`<button data-act="mode" data-n="${mode}" aria-pressed="${(isSolo(game)?'solo':'two')===mode}">${t(mode)}</button>`).join('')}</div>`
 }
 function redraw(){
  document.documentElement.lang=codes[language]
+ $('#game').classList.toggle('solo',isSolo(game))
  document.title='Next Job · '+t('tagline')
  drawNav()
  $('.era').innerHTML=`<div class="eyebrow"><span>${pageTitle(game.era)}</span><div class="track" aria-hidden="true">${Array.from({length:6},(_,i)=>'<i class="'+(i<game.era?'filled':'')+'"></i>').join('')}</div></div><h2>${eraTitle(game.era)}</h2>`
  hand(0);hand(1);drawGrid();drawStatus()
- save();fit()
+ save();fit();scheduleComputer()
 }
 function fit(){
  for(const block of $$('.words,.miniword')){
@@ -4205,6 +4290,23 @@ function fit(){
    const overflowing=()=>block.scrollHeight>block.clientHeight+1||block.scrollWidth>block.clientWidth+1||parent.scrollHeight>parent.clientHeight+2
    while(ratio>.56&&overflowing()){ratio-=.04;block.style.setProperty('--fit',ratio.toFixed(2))}
  }
+}
+// No pending computer action can survive a reset, undo, modal or era change.
+let computerTimer=null
+function pauseComputer(){
+ if(computerTimer!==null)clearTimeout(computerTimer)
+ computerTimer=null
+}
+function scheduleComputer(){
+ pauseComputer()
+ if(view||dialog.open||!computerTurn(game))return
+ const state=game,era=game.era,count=game.moves.length
+ computerTimer=setTimeout(()=>{
+   computerTimer=null
+   if(game!==state||game.era!==era||game.moves.length!==count||view||dialog.open||!computerTurn(game))return
+   const pos=computerMove(game)
+   if(pos!==null)playAt(pos,computerJoker(game,language))
+ },reduce.matches?250:650)
 }
 function playAt(pos,custom){
  const side=who(game), from=$('#'+colour[side]+' .face').getBoundingClientRect()
@@ -4225,6 +4327,7 @@ function playAt(pos,custom){
  }else chime('card',side)
 }
 function openSheet(type,title,body,over=''){
+ pauseComputer()
  if(!dialog.open)lastFocus=document.activeElement
  view=type
  dialog.className=type
@@ -4237,12 +4340,13 @@ function dismiss(){
  if(dialog.open)dialog.close()
  view=null
  if(lastFocus?.isConnected)lastFocus.focus({preventScroll:true})
+ scheduleComputer()
 }
 function modalAction(action,label,alt=''){
  return `<button class="action ${alt}" data-act="${action}">${label}</button>`
 }
 function rules(){
- openSheet('rules',t('how'),`<p>${t('intro')}</p><ol>${t('rules').map(rule=>'<li>'+rule+'</li>').join('')}</ol>
+ openSheet('rules',t('how'),`<p>${t('intro')}</p><p class="guideTip">${t('soloIntro')}</p><ol>${t('rules').map(rule=>'<li>'+rule+'</li>').join('')}</ol>
  <p class="guideTip">${t('ideaRule')}</p>
  <p class="footnote">${t(available?'saved':'volatile')}</p>
  <div class="actions"><button class="action" data-act="offline">${icon('save')}${t('offline')}</button></div>
@@ -4251,8 +4355,19 @@ function rules(){
 function languageMenu(){
  openSheet('languages',t('lang'),`<div class="langlist">${langs.map((l,i)=>`<button data-act="selectlang" data-n="${i}" lang="${codes[i]}" aria-pressed="${i===language}">${l}${i===language?icon('check'):''}</button>`).join('')}</div>`)
 }
-function askReset(){
- openSheet('reset',t('confirm'),`<p>${t('lose')}</p><div class="actions">${modalAction('close',t('cancel'),'secondary')}${modalAction('again',t('reset'))}</div>`)
+function askReset(mode=null){
+ const choices=(mode?[mode]:['solo','two']).map(m=>`<button class="action" data-act="startMode" data-n="${m}">${t(m)}</button>`).join('')
+ openSheet('reset',t('confirm'),`<p>${t('lose')}</p><div class="actions">${choices}${modalAction('close',t('cancel'),'secondary')}</div>`)
+}
+function newGame(mode,opening=false){
+ pauseComputer()
+ game=create(opening,mode)
+ dismiss();redraw();chime('card')
+}
+function changeMode(mode){
+ if((isSolo(game)?'solo':'two')===mode)return
+ if(game.moves.length||game.past.length||game.finished)askReset(mode)
+ else newGame(mode,true)
 }
 function details(m,era=game.era,back=''){
  const c=card(era,m.id), s=c.joker&&!m.word?4:suiting({...m,era})
@@ -4270,6 +4385,7 @@ function joker(pos){
  <form id="jokerForm" class="${colour[side]}">
  <fieldset><legend>${t('suit')}</legend>${[2*side,2*side+1].map((s,i)=>`<label><input name="suit" type="radio" value="${s}" ${i?'':'checked'}><span>${pip(s)}<span class="sr">${symbols[s]}</span></span></label>`).join('')}</fieldset>
  <input aria-label="${c.words[language]}" name="word" type="text" required maxlength="55" autocomplete="off" pattern=".*\\S.*">
+ <button type="button" class="action secondary existingSkill" data-act="existingSkill">${t('existingSkill')}</button>
  <div class="actions"><button class="action" type="submit">${t('play')}</button></div></form>`,player(side)+' · '+t('joker'))
 }
 function clean(str){return str.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/['’]/g,'').toLowerCase().trim()}
@@ -4320,7 +4436,7 @@ function showResult(){
  openSheet('result',t('invent'),body,pageTitle(game.era)+' · '+(isDraw?t('draw'):eraTitle(game.era)))
 }
 function outcomeLabel(r){
- return t(r.winner===null?'draw':colour[r.winner]+'win')
+ return r.winner===null?t('draw'):winLabel(r.winner)
 }
 function recordHeading(r){
  return [t('era')+' '+r.era,eraTitle(r.era),outcomeLabel(r)].join(' · ')
@@ -4330,7 +4446,7 @@ function scoreLine(){
 }
 function summary(){
  const red=score(game,0),black=score(game,1)
- const label=t(red===black?'tie':red>black?'redwin':'blackwin')
+ const label=red===black?t('tie'):winLabel(red>black?0:1)
  openSheet('summary',label,`<div class="tally">${scoreLine()}</div>
  <p>${t('reflect')}</p><ol class="records">${game.past.map(r=>`<li><small>${recordHeading(r)}</small>
  <b>${esc(currentTitle(r)||t('invent'))}</b><span>${r.group.map(m=>esc(titleOf(m,r.era))).join(' · ')}</span>${r.story?'<p>'+esc(r.story)+'</p>':''}</li>`).join('')}</ol>
@@ -4378,7 +4494,7 @@ document.addEventListener('click',e=>{
  const {act,pos,id,n}=el.dataset
  const move=()=>game.moves.find(m=>m.pos===Number(pos))
  const handlers={
-  play(){const c=card(game.era,game.piles[who(game)][0]);if(c.joker)joker(+pos);else playAt(+pos)},
+  play(){if(computerTurn(game))return;const c=card(game.era,game.piles[who(game)][0]);if(c.joker)joker(+pos);else playAt(+pos)},
   read(){details(id!=null?{id:+id}:move())},
   detail(){details(move(),game.era,'result')},
   close:closePanel,lang:languageMenu,
@@ -4399,9 +4515,19 @@ document.addEventListener('click',e=>{
   privateNext(){finishEra(true)},
   selectlang(){language=+n;dismiss();redraw()},
   sound(){sound=!sound;chime('card');drawNav();save()},
-  rules,reset:askReset,
-  again(){game=create();dismiss();redraw();chime('card')},
-  undo(){undo(game);redraw();chime('undo')},
+  rules,reset(){askReset()},
+  mode(){changeMode(n)},
+  startMode(){newGame(n)},
+  again(){newGame(isSolo(game)?'solo':'two')},
+  undo(){pauseComputer();if(undoTurn(game)){redraw();chime('undo')}else scheduleComputer()},
+  existingSkill(){
+    const form=$('#jokerForm')
+    if(!form||computerTurn(game))return
+    const suit=Number(form.querySelector('[name="suit"]:checked').value)
+    const field=form.querySelector('[name="word"]')
+    field.value=existingSkill(game,suit,language,Math.random,field.value)
+    field.focus()
+  },
   guide(){guide()},backguide(){guide(true)},
   deck(){guideEra=+n;guideScroll=0;guide(true)},
   item(){guideScroll=dialog.scrollTop;details({id:+id},guideEra,'backguide')},
@@ -4433,7 +4559,7 @@ dialog.addEventListener('change',e=>{
 })
 dialog.addEventListener('submit',e=>{
  e.preventDefault()
- if(e.target.id!=='jokerForm')return
+ if(e.target.id!=='jokerForm'||computerTurn(game))return
  const form=new FormData(e.target)
  const word=form.get('word').trim()
  if(!word)return
